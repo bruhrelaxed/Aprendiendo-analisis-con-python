@@ -1,2 +1,2 @@
-###Apuntes de python###
+#Apuntes de python
 
